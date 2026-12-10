@@ -3,9 +3,9 @@
     <img width="100%" alt="Sahil Shaikh - SahilShaikh.ai" src="https://github.com/user-attachments/assets/0515f6f2-30e4-46c7-acef-8133650b61d6" />
   </a>
   
-  <p align="center">
+<p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer+%26+UI+Designer;Building+AI+Agents+%26+Interactive+3D+Web+Apps;Creator+of+Speclock+%26+Skeleton;Always+Shipping+Clean+Code" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer+%26+UI+Designer;Building+AI+Agents+%26+Interactive+3D+Web+Apps;Creator+of+Melofy+%26+DesignCraft;Always+Shipping+Clean+Code" alt="Typing SVG" />
   </a>
 </p>
 
