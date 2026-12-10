@@ -2,8 +2,6 @@
   <a href="https://github.com/TufaniKunn">
     <img width="100%" alt="Sahil Shaikh - SahilShaikh.ai" src="https://github.com/user-attachments/assets/0515f6f2-30e4-46c7-acef-8133650b61d6" />
   </a>
-
-  <br /><br />
   
   <p align="center">
   <a href="https://git.io/typing-svg">
