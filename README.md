@@ -4,6 +4,12 @@
   </a>
 
   <br /><br />
+  
+  <p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer+%26+UI+Designer;Building+AI+Agents+%26+Interactive+3D+Web+Apps;Creator+of+Speclock+%26+Skeleton;Always+Shipping+Clean+Code" alt="Typing SVG" />
+  </a>
+</p>
 
   <p>
     <a href="https://github.com/TufaniKunn?tab=followers">
