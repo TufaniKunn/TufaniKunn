@@ -1,0 +1,120 @@
+{
+  "github": {
+    "username": "TufaniKunn"
+  },
+  "name": "Sahil Shaikh",
+  "role": "Full-Stack Developer & Vibe Coder",
+  "location": "Mumbai",
+  "photo": "profile/assets/avatar.jpg",
+  "photoCrop": {
+    "left": 58,
+    "top": 36,
+    "width": 560,
+    "height": 560,
+    "grid": 40
+  },
+  "stack": [
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "Three.js", "icon": "siThreedotjs" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "HTML5", "icon": "siHtml5" },
+    { "name": "CSS", "icon": "siCss" },
+    { "name": "Git", "icon": "siGit" }
+  ],
+  "now": {
+    "title": "What I'm up to",
+    "command": "cat now.txt",
+    "items": [
+      { "label": "BUILDING", "value": "Skeleton, speclock & Animate" },
+      { "label": "FOCUS", "value": "Agent skills, full-stack & UI" },
+      { "label": "PORTFOLIO", "value": "designcraft.website" }
+    ]
+  },
+  "about": {
+    "command": "git log --graph --decorate --oneline",
+    "entries": [
+      {
+        "date": "2026-12-15",
+        "message": "ship Skeleton: zero-dependency Agent Skill + Python pack"
+      },
+      {
+        "date": "2026-12-10",
+        "message": "lock specs first: speclock keeps agents on the plan"
+      },
+      {
+        "date": "2026-12-07",
+        "message": "stack: javascript, three.js, node.js, react, python"
+      },
+      {
+        "date": "2026-10-01",
+        "message": "full-stack developer & vibe coder, based in Mumbai"
+      },
+      {
+        "date": "2025-03-31",
+        "message": "init: hello world from @TufaniKunn"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "name": "Skeleton",
+      "url": "https://github.com/TufaniKunn/Skeleton",
+      "description": "A lightweight, zero-dependency Agent Skill and Python compression toolkit that cuts input and output token consumption.",
+      "language": "Python",
+      "tags": ["agent-skill", "python", "compression"]
+    },
+    {
+      "name": "speclock",
+      "url": "https://github.com/TufaniKunn/speclock",
+      "description": "Stops AI coding agents from guessing. It asks one clear question at a time, then locks your approved plan in SPEC.md.",
+      "language": "Python",
+      "tags": ["agent-skill", "spec-driven", "workflow"]
+    },
+    {
+      "name": "Animate",
+      "url": "https://github.com/TufaniKunn/Animate",
+      "description": "104 tested microinteractions, motion rules, design tokens, and a zero-dependency JS helper that makes websites feel alive.",
+      "language": "Python",
+      "tags": ["agent-skill", "motion", "css"]
+    },
+    {
+      "name": "TufaniKunn",
+      "url": "https://github.com/TufaniKunn/TufaniKunn",
+      "description": "This GitHub profile, rebuilt as a stack of animated SVG cards on a contribution-graph grid and refreshed every day.",
+      "language": "JavaScript",
+      "tags": ["svg", "node.js", "automation"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@TufaniKunn",
+      "url": "https://github.com/TufaniKunn",
+      "icon": "siGithub"
+    },
+    {
+      "label": "Instagram",
+      "handle": "@Sahilshaikh.ai",
+      "url": "https://www.instagram.com/sahilshaikh.ai/",
+      "icon": "siInstagram"
+    },
+    {
+      "label": "Portfolio",
+      "handle": "designcraft.website",
+      "url": "https://designcraft.website",
+      "icon": "line:arrow"
+    },
+    {
+      "label": "Repositories",
+      "handle": "github.com/TufaniKunn",
+      "url": "https://github.com/TufaniKunn?tab=repositories",
+      "icon": "line:folder"
+    }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "done": "Everything up-to-date"
+  }
+}

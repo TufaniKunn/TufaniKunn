@@ -1,0 +1,21 @@
+{
+  "name": "tufanikunn-profile-readme",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sahil Shaikh's GitHub profile README, built as a stack of animated SVG cards made of contribution-graph squares.",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

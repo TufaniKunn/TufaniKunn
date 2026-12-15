@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="../">
+<title>Sahil Shaikh - GitHub README preview</title>
+<style>
+  :root {
+    --ui-bg: #070d17;
+    --ui-panel: #0e1726;
+    --ui-border: rgba(160, 200, 255, .12);
+    --ui-text: #eef5fc;
+    --ui-muted: #8ea6bf;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    min-height: 100vh;
+    background: radial-gradient(1100px 480px at 50% -12%, #10233d 0%, transparent 62%), var(--ui-bg);
+    color: var(--ui-text);
+    font-family: var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  .toolbar {
+    position: sticky; top: 0; z-index: 20;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px;
+    padding: 12px 24px;
+    background: rgba(7, 13, 23, .88);
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--ui-border);
+  }
+  .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .mark { display: grid; grid-template-columns: repeat(2, 7px); gap: 2px; flex: none; }
+  .mark i { width: 7px; height: 7px; border-radius: 1.5px; display: block; }
+  .mark i:nth-child(1) { background: #74bdff; }
+  .mark i:nth-child(2) { background: #2f8ee8; }
+  .mark i:nth-child(3) { background: #1c5ca6; }
+  .mark i:nth-child(4) { background: #17395f; }
+  .titles { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .titles strong { font-size: 14px; font-weight: 700; letter-spacing: .01em; }
+  .titles .sub { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 8px; font-size: 12px; color: var(--ui-muted); }
+  .titles .sub code { font-family: var(--mono); font-size: 11px; color: #cfe3f8; }
+  .controls { display: flex; align-items: center; gap: 10px; }
+  .seg { display: inline-flex; padding: 3px; gap: 2px; border-radius: 10px; background: var(--ui-panel); border: 1px solid var(--ui-border); }
+  .seg button, .replay {
+    font: 600 13px/1 var(--sans); color: var(--ui-muted); background: transparent;
+    border: 0; border-radius: 7px; padding: 8px 13px; cursor: pointer;
+    transition: color .15s ease, background-color .15s ease, border-color .15s ease;
+  }
+  .seg button:hover { color: var(--ui-text); }
+  .seg button[aria-pressed="true"] { background: #f2f8fe; color: #0b2136; }
+  .replay { padding: 9px 14px; border: 1px solid var(--ui-border); color: var(--ui-text); background: var(--ui-panel); border-radius: 10px; }
+  .replay:hover { border-color: rgba(116, 189, 255, .55); color: #bfe2ff; }
+  .replay:active { transform: translateY(1px); }
+  button:focus-visible { outline: 2px solid #7fc4ff; outline-offset: 2px; }
+  .stage {
+    display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start;
+    gap: 24px; padding: 28px 24px 8px;
+  }
+  .panel {
+    flex: 0 0 auto; width: 904px; max-width: 100%;
+    border-radius: 12px; overflow: hidden;
+    background: #fff; border: 1px solid #d1d9e0;
+    box-shadow: 0 24px 60px -24px rgba(0, 0, 0, .55);
+  }
+  .panel[hidden] { display: none !important; }
+  .panel-dark { background: #0d1117; border-color: #30363d; }
+  .panel-bar {
+    display: flex; align-items: center; gap: 10px;
+    height: 42px; padding: 0 14px;
+    font: 500 12.5px/1 var(--sans);
+  }
+  .panel-light .panel-bar { background: #f6f8fa; color: #59636e; border-bottom: 1px solid #d1d9e0; }
+  .panel-dark .panel-bar { background: #161b22; color: #9198a1; border-bottom: 1px solid #30363d; }
+  .dots { display: inline-flex; gap: 5px; margin-right: 2px; }
+  .dots i { width: 9px; height: 9px; border-radius: 2px; display: block; }
+  .panel-light .dots i:nth-child(1) { background: #2b87de; }
+  .panel-light .dots i:nth-child(2) { background: #7bb9ec; }
+  .panel-light .dots i:nth-child(3) { background: #b5d8f5; }
+  .panel-dark .dots i:nth-child(1) { background: #74bdff; }
+  .panel-dark .dots i:nth-child(2) { background: #2f8ee8; }
+  .panel-dark .dots i:nth-child(3) { background: #1c5ca6; }
+  .panel-bar .file { font-family: var(--mono); font-size: 12px; font-weight: 600; }
+  .panel-bar .scheme {
+    margin-left: auto; display: inline-flex; align-items: center; gap: 7px;
+    font-family: var(--mono); font-size: 11px; letter-spacing: .04em; white-space: nowrap; opacity: .88;
+  }
+  .scheme::before { content: ""; width: 7px; height: 7px; border-radius: 50%; }
+  .panel-light .scheme::before { background: #2b87de; }
+  .panel-dark .scheme::before { background: #74bdff; }
+  .panel-scroll { overflow-x: auto; padding: 28px 32px 40px; }
+  /* GitHub markdown-body approximation, so cards wrap exactly as in a README. */
+  .markdown-body {
+    width: 838px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+    font-size: 16px; line-height: 1.5; color: #1f2328; word-wrap: break-word;
+  }
+  .markdown-body p { margin-top: 0; margin-bottom: 16px; }
+  .markdown-body img { max-width: 100%; box-sizing: content-box; background-color: transparent; border-style: none; }
+  .note {
+    max-width: 904px; margin: 4px auto 0; padding: 0 24px 36px;
+    text-align: center; font-size: 12.5px; line-height: 1.7; color: var(--ui-muted);
+  }
+  .note code {
+    font-family: var(--mono); font-size: 11.5px; color: #d8e9fb;
+    background: rgba(160, 200, 255, .08); padding: 1px 5px; border-radius: 4px;
+  }
+  @media (max-width: 760px) {
+    .toolbar { padding: 10px 14px; }
+    .stage { padding: 16px 12px 6px; gap: 16px; }
+    .panel-scroll { padding: 20px 18px 28px; }
+  }
+</style>
+</head>
+<body>
+<header class="toolbar">
+  <div class="brand">
+    <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <div class="titles">
+      <strong>README preview &middot; @TufaniKunn</strong>
+      <span class="sub">
+        <span>GitHub content column 838px</span>
+        <span>animated SVG cards &middot; light + dark</span>
+        <span>everything is editable in <code>profile/config.json</code></span>
+      </span>
+    </div>
+  </div>
+  <div class="controls">
+    <div class="seg" role="group" aria-label="Color scheme view">
+      <button type="button" data-view="split" aria-pressed="true">Split</button>
+      <button type="button" data-view="light" aria-pressed="false">Light</button>
+      <button type="button" data-view="dark" aria-pressed="false">Dark</button>
+    </div>
+    <button type="button" class="replay" id="replay" title="Restart every card animation from the beginning">Replay</button>
+  </div>
+</header>
+<main>
+  <div class="stage">
+    <section class="panel panel-light" aria-label="GitHub README in light mode">
+      <div class="panel-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="file">README.md</span><span class="scheme">prefers-color-scheme: light</span></div>
+      <div class="panel-scroll"><div class="markdown-body" data-panel="light"></div></div>
+    </section>
+    <section class="panel panel-dark" aria-label="GitHub README in dark mode">
+      <div class="panel-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="file">README.md</span><span class="scheme">prefers-color-scheme: dark</span></div>
+      <div class="panel-scroll"><div class="markdown-body" data-panel="dark"></div></div>
+    </section>
+  </div>
+  <p class="note">
+    Each card loops in 10.5&ndash;12.5s: build &rarr; hold &rarr; clear. With <code>prefers-reduced-motion</code> the finished card is shown with no motion.
+    <br>Use <code>Split</code>, <code>Light</code> or <code>Dark</code> to switch views and <code>Replay</code> to restart the loop.
+  </p>
+</main>
+<template id="readme-source">
+%%README_BLOCKS%%
+</template>
+<script>
+(function () {
+  var template = document.getElementById('readme-source');
+  var raw = template.innerHTML;
+  var panels = {
+    light: document.querySelector('[data-panel="light"]'),
+    dark: document.querySelector('[data-panel="dark"]')
+  };
+
+  // Light and dark panels both start from the README markup. We drop <source>
+  // and, for the dark panel, point each <img> at its -dark.svg twin so both
+  // schemes render deterministically side by side.
+  function htmlFor(mode) {
+    var holder = document.createElement('template');
+    holder.innerHTML = raw;
+    Array.prototype.forEach.call(holder.content.querySelectorAll('source'), function (node) {
+      node.remove();
+    });
+    if (mode === 'dark') {
+      Array.prototype.forEach.call(holder.content.querySelectorAll('img'), function (img) {
+        img.setAttribute('src', (img.getAttribute('src') || '').replace('-light.svg', '-dark.svg'));
+      });
+    }
+    return holder.innerHTML;
+  }
+
+  var built = { light: htmlFor('light'), dark: htmlFor('dark') };
+
+  function replay() {
+    // Re-inserting the markup restarts every CSS keyframe animation from 0s.
+    panels.light.innerHTML = built.light;
+    panels.dark.innerHTML = built.dark;
+  }
+
+  var viewButtons = Array.prototype.slice.call(document.querySelectorAll('[data-view]'));
+  function setView(view) {
+    panels.light.closest('.panel').hidden = view === 'dark';
+    panels.dark.closest('.panel').hidden = view === 'light';
+    viewButtons.forEach(function (button) {
+      button.setAttribute('aria-pressed', String(button.getAttribute('data-view') === view));
+    });
+  }
+
+  viewButtons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      setView(button.getAttribute('data-view'));
+    });
+  });
+  document.getElementById('replay').addEventListener('click', replay);
+
+  replay();
+  setView('split');
+})();
+</script>
+</body>
+</html>
