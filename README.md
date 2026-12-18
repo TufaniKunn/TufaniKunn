@@ -50,9 +50,9 @@
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
     <img src="profile/cards/project-3-light.svg" width="49%" alt="Animate project card — Python: 104 tested microinteractions, motion rules, design tokens, and a zero-dependency JS helper that makes websites feel alive. Tags: #agent-skill #motion #css.">
   </picture></a>
-  <a href="https://github.com/TufaniKunn/TufaniKunn"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
-    <img src="profile/cards/project-4-light.svg" width="49%" alt="TufaniKunn project card — JavaScript: This GitHub profile, rebuilt as a stack of animated SVG cards on a contribution-graph grid and refreshed every day. Tags: #svg #node.js #automation.">
+  <a href="https://github.com/TufaniKunn/Flow"><picture>
+   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
+   <img src="profile/cards/project-4-light.svg" width="49%" alt="Flow project card — AI-powered voice typing and writing assistant.">
   </picture></a>
 </p>
 
@@ -69,9 +69,9 @@
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg">
     <img src="profile/cards/link-3-light.svg" width="23%" alt="Portfolio link button — designcraft.website.">
   </picture></a>
-  <a href="https://github.com/TufaniKunn/Flow"><picture>
-   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
-   <img src="profile/cards/project-4-light.svg" width="49%" alt="Flow project card — AI-powered voice typing and writing assistant.">
+  <a href="https://github.com/TufaniKunn?tab=repositories"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg">
+    <img src="profile/cards/link-4-light.svg" width="23%" alt="Repositories link button — github.com/TufaniKunn.">
   </picture></a>
 </p>
 
